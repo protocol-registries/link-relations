@@ -13,6 +13,20 @@ See [RFC8288](https://tools.ietf.org/html/rfc8288) for more information about li
 
 Once approved, your request will be incorporated into the IANA registry, whereupon it will be officially registered.
 
+## When to Register
+
+Generally, a registration request should be made when your document is mature enough for wide review. 
+
+If your reference is an Internet-Draft, that means when it's adopted by a stream (e.g., the IETF stream, the Independent stream), not beforehand.
+
+If your reference is in another standards body, a request can be made before the document is finalised.
+
+If your reference is from an Open Source project, community or commerical group, a request can be made once your document becomes public, but anticipatory requests are discouraged, and may be refused or delayed.
+
+## Choosing a Relation Name
+
+Relations that are not defined by standards are encouraged to use a name that includes that use (or an abbreviation) as a prefix; for example, if the Foo Application needs a description relation, it might use `foo-desc`; `description` is too generic. Broadly applicable field names that are not standards-defined may be refused registration.
+
 ## Describing Link Relations
 
 There are many ways to fill out the `description` field, but in general it's good if it aligns with the terminology in [RFC8288](https://tools.ietf.org/html/rfc8288). Some examples:
@@ -29,12 +43,3 @@ Specifications that are hosted on single-purpose Web sites or GitHub repositorie
 
 The specification document must define the registered value as a link relation. Requests to register terms specified for other purposes will be rejected.
 
-## When to Register
-
-Generally, a registration request should be made when your document is mature enough for wide review. 
-
-If your reference is an Internet-Draft, that means when it's adopted by a stream (e.g., the IETF stream, the Independent stream), not beforehand.
-
-If your reference is in another standards body, a request can be made before the document is finalised.
-
-If your reference is from an Open Source project, community or commerical group, a request can be made once your document becomes public, but anticipatory requests are discouraged, and may be refused or delayed.
